@@ -1,0 +1,55 @@
+.landing-bg {
+  background: url('/plants/landing-bg.jpg') center/cover no-repeat;
+  margin-left: 25%;
+  position: relative;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100vw;
+  height: 100vh;
+  min-height: 100vh;
+  min-width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: -1;
+}
+body, #root {
+  width: 100vw;
+  height: 100vh;
+  min-height: 100vh;
+  min-width: 100vw;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+}
+.landing-content {
+  background: rgba(255,255,255,0.85);
+  padding: 2rem 3rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.1);
+}
+.landing-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+.landing-content p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+.landing-content button {
+  font-size: 1.1rem;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 8px;
+  background: #4caf50;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.landing-content button:hover {
+  background: #388e3c;
+}
